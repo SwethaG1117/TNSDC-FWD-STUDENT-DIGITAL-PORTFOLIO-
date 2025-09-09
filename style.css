@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Student Portfolio</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background-color: #e8f0fe;
+
+            color: #333;
+
+            margin: 0;
+
+            padding: 0;
+
+        }
+
+        .container {
+
+            width: 80%;
+
+            margin: auto;
+
+            padding: 20px;
+
+            background-color: white;
+
+            margin-top: 30px;
+
+            border-radius: 8px;
+
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+        }
+
+        h1, h2 {
+
+            color: #2b4eff;
+
+        }
+
+        ul, ol {
+u
+          
+            margin-left: 20px;
+
+        }
+
+        .contact p {
+
+            margin: 5px 0;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+</body>
+
+</html>
